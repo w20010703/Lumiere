@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Description Generator - Gemini API</title>
+  <link href="/styles.css" rel="stylesheet">
+  
+  <!-- React -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  
+  <!-- Babel Standalone for JSX -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  
+  <!-- Dependencies - Note: Some packages may need to be bundled or loaded differently in production -->
+  <!-- For development, we'll use a polyfill approach -->
+  <script>
+    // Simple polyfills for missing dependencies
+    // In production, consider bundling these dependencies
+    if (typeof window.clsx === 'undefined') {
+      // clsx polyfill
+      window.clsx = function(...args) {
+        return args.filter(Boolean).join(' ');
+      };
+    }
+    
+    if (typeof window.twMerge === 'undefined') {
+      // tailwind-merge polyfill (simplified)
+      window.twMerge = function(...args) {
+        return args.filter(Boolean).join(' ');
+      };
+    }
+    
+    if (typeof window.cva === 'undefined') {
+      // class-variance-authority polyfill (simplified)
+      window.cva = function(base, config) {
+        return function(options) {
+          let classes = base || '';
+          if (config && config.variants && options) {
+            Object.keys(options).forEach(key => {
+              if (config.variants[key] && config.variants[key][options[key]]) {
+                classes += ' ' + config.variants[key][options[key]];
+              }
+            });
+          }
+          return classes.trim();
+        };
+      };
+    }
+    
+    if (typeof window.Slot === 'undefined') {
+      // Slot polyfill
+      window.Slot = React.forwardRef(({ children, ...props }, ref) => {
+        if (React.isValidElement(children)) {
+          return React.cloneElement(children, { ...props, ...children.props, ref });
+        }
+        return React.createElement('div', { ...props, ref }, children);
+      });
+    }
+  </script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+  <div id="root"></div>
+
+  <!-- Load utility functions -->
+  <script type="text/babel" src="/src/lib/utils.js"></script>
+  
+  <!-- Load UI components -->
+  <script type="text/babel" src="/src/components/ui/input.jsx"></script>
+  <script type="text/babel" src="/src/components/ui/button.jsx"></script>
+  <script type="text/babel" src="/src/components/ui/loading-spinner.jsx"></script>
+  
+  <!-- Load main app -->
+  <script type="text/babel" src="/src/app.jsx"></script>
+  <script type="text/babel" src="/src/WardrobeUpload.jsx"></script>
+  <script type="text/babel" src="/src/PreferencePage.jsx"></script>
+  <script type="text/babel" src="/src/ShopPage.jsx"></script>
+  
+  <!-- Initialize app -->
+  <script type="text/babel">
+    function getQueryParam(name) {
+      const params = new URLSearchParams(window.location.search);
+      return params.get(name);
+    }
+    const view = (getQueryParam('view') || '').toLowerCase();
+    let Component = FileUploadForm;
+    if (view === 'wardrobe') {
+      Component = window.WardrobeUpload || FileUploadForm;
+    } else if (view === 'preferences') {
+      Component = window.PreferencePage || FileUploadForm;
+    } else if (view === 'shop') {
+      Component = window.ShopPage || FileUploadForm;
+    } else {
+      // default to preferences
+      Component = window.PreferencePage || FileUploadForm;
+    }
+    ReactDOM.createRoot(document.getElementById('root')).render(
+      React.createElement(Component)
+    );
+  </script>
+</body>
+</html>

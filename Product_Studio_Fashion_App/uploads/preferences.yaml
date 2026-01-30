@@ -1,0 +1,38 @@
+preferences:
+  gender: female
+  colors:
+    - orange
+    - blue
+    - light blue
+    - white
+    - green
+    - black
+  materials:
+    - leather
+    - denim
+  occasion:
+    - casual
+    - everyday
+    - fashion event
+  price_range: luxury
+  styles:
+    - jeans
+    - cardigan
+    - camisole
+    - shirt
+    - dress
+    - crop top
+    - sneakers
+    - handbag
+  brands:
+    - Chanel
+  patterns:
+    - solid
+    - quilted
+    - tartan
+    - striped
+  fit:
+    - wide-leg
+    - loose
+    - cropped
+notes:

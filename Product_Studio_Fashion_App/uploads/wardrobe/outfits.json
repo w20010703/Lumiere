@@ -1,0 +1,79 @@
+{
+  "casual": {
+    "outfits": [
+      {
+        "itemIds": [
+          "1764975757329-5tyzxo",
+          "1764975757329-nxe3ea",
+          "1764975757329-ziyssv",
+          "1764975757329-uqeq42",
+          "1764975757329-bf3ghy",
+          "1764975757329-hcur24",
+          "1765260845005-5aj09o"
+        ],
+        "reasoning": "A classic and comfortable casual ensemble featuring a white t-shirt paired with modern wide-leg jeans. The black leather belt adds definition, complemented by subtle gold jewelry and black sunglasses. The patterned tote bag is a practical and stylish addition for everyday wear."
+      }
+    ],
+    "missingItems": [],
+    "globalSuggestions": [],
+    "updatedAt": "2025-12-21T22:46:26.945Z"
+  },
+  "business": {
+    "outfits": [
+      {
+        "itemIds": [
+          "1765260845005-urcuu7",
+          "1765260845005-5hohhd",
+          "1764975757329-ziyssv",
+          "1764975757329-uqeq42",
+          "1764975757329-bf3ghy",
+          "1764975757329-hcur24",
+          "1765260845005-97u5n4",
+          "1765260845005-5aj09o"
+        ],
+        "reasoning": "This ensemble features a comfortable yet chic white wrap blouse paired with modern wide-leg brown trousers, creating a relaxed but polished silhouette. The white blazer adds a professional layer, while beige ballet flats ensure comfort and style. A dark patterned tote, a black belt, and minimal gold accessories complete the refined business casual look with a cohesive neutral palette."
+      }
+    ],
+    "missingItems": [],
+    "globalSuggestions": [],
+    "updatedAt": "2025-12-09T14:58:10.111Z"
+  },
+  "sporty": {
+    "outfits": [
+      {
+        "itemIds": [
+          "1764975757329-5tyzxo",
+          "1765292134408-vox1z3",
+          "1764975757329-hcur24",
+          "1764975757329-bf3ghy",
+          "1764975757329-lmkruv",
+          "1765260845005-5aj09o"
+        ],
+        "reasoning": "This outfit combines comfort and style for an active day. The breathable White T-Shirt pairs perfectly with the flexible Black Leggings, offering ease of movement. White Sneakers ensure comfort and support for walking or light workouts. The Patterned Tote Bag can carry essentials, while Black Sunglasses and a Gold Wrist Watch add a touch of casual flair and functionality."
+      }
+    ],
+    "missingItems": [],
+    "globalSuggestions": [],
+    "updatedAt": "2025-12-09T14:58:31.302Z"
+  },
+  "formal": {
+    "outfits": [
+      {
+        "itemIds": [
+          "1765260845005-urcuu7",
+          "1765260845005-5hohhd",
+          "1764975757329-uqeq42",
+          "1764975757329-bf3ghy",
+          "1764975757329-ziyssv",
+          "1765260845005-5aj09o"
+        ],
+        "reasoning": "This ensemble combines crisp tailoring with elegant neutrals, creating a sophisticated and polished look suitable for high-end formal events. The wide-leg trousers add a modern touch, while gold accessories provide a touch of luxury and refinement."
+      }
+    ],
+    "missingItems": [
+      "Heels (e.g., black, nude, or metallic pumps)"
+    ],
+    "globalSuggestions": [],
+    "updatedAt": "2025-12-09T14:58:21.179Z"
+  }
+}

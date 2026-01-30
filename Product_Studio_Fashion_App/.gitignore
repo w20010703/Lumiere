@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+apps/*/node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Build outputs
+apps/web/public/styles.css
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
